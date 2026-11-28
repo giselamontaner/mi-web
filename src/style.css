@@ -5,6 +5,7 @@
 @import "tw-animate-css";
 @import "./styles/variables.css";
 
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
