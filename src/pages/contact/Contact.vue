@@ -12,13 +12,13 @@ import Navbar from '@/components/layout/Navbar.vue'
 
         <!-- Texto de presentación -->
         <div>
-          <p class="mb-6 text-sm font-bold uppercase tracking-[0.3em]">
+          <p class="mb-6 text-sm font-bold uppercase tracking-[0.3em] animate-bounce">
             ¿Tienes algo en mente?
           </p>
 
           <h1 class="text-6xl font-black leading-[0.9] tracking-tighter md:text-8xl">
             HABLEMOS
-            <span class="text-[#007F86]">!</span>
+            <span class="text-[#007F86] animate-pulse">!</span>
           </h1>
 
           <p class="mt-8 max-w-lg text-xl leading-relaxed">
@@ -32,17 +32,17 @@ import Navbar from '@/components/layout/Navbar.vue'
             </p>
 
             <a
-              href="https://www.instagram.com/"
+              href="https://www.instagram.com/sor.laurence/"
               target="_blank"
               class="mt-4 inline-block text-2xl font-black underline decoration-[#007F86] decoration-4 underline-offset-4 transition hover:text-[#007F86]"
             >
-              INSTAGRAM ↗
+             MI INSTAGRAM 
             </a>
           </div>
         </div>
 
         <!-- Formulario -->
-        <div class="border-2 border-black bg-[#ff4fa3] p-6 md:p-10">
+        <div class="border-2 border-black bg-[#19bbca] p-6 md:p-10">
           <form class="flex flex-col gap-6">
 
             <div>
@@ -82,7 +82,7 @@ import Navbar from '@/components/layout/Navbar.vue'
               type="submit"
               class="border-2 border-black bg-black px-6 py-4 font-black uppercase text-white transition hover:bg-[#007F86] hover:text-black"
             >
-              Enviar mensaje ↗
+             ✮ Enviar mensaje ✮
             </button>
 
           </form>

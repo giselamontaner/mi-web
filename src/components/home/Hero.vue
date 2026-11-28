@@ -26,11 +26,11 @@ import FloatingDecor from '@/components/decorative/FloatingDecor.vue';
   </span>
 </div>
 
-    <p class="mb-6 text-sm font-bold uppercase tracking-[0.3em]">
-      Artista · Valencia
+    <p class="mb-6 text-sm font-bold uppercase text-purple-600 tracking-[0.3em]">
+      ꩜ ARTIST IN PROGRESS ꩜
     </p>
 
-    <h1 class="text-4xl font-black leading-[0.95] tracking-tighter text-[#007F86] sm:text-5xl md:text-7xl lg:text-9xl">
+    <h1 class="text-4xl font-black leading-[0.95] tracking-tighter color text-[#007F86] sm:text-5xl md:text-7xl lg:text-9xl">
       PERSONAS,
       <br />
       RAREZAS &
@@ -46,9 +46,10 @@ import FloatingDecor from '@/components/decorative/FloatingDecor.vue';
 
     <a
       href="/#/obra"
-      class="mt-10 rounded-full border-2 border-black px-8 py-4 font-bold transition-all duration-300 hover:bg-black hover:text-white"
+      class="mt-10 rounded-full border-2 border-black px-8 py-4 font-bold text-black bg-gradient-to-r from-pink-600 via-yellow-300 to-teal-400 transition-all duration-300 hover:bg-pink-600 hover:text-lime-700 hover:shadow-2xl shadow-blue-700 "
     >
-      EXPLORAR MI OBRA ↗
+   
+       DESCUBREME
     </a>
 
   </section>

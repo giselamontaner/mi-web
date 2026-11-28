@@ -16,7 +16,8 @@ import Navbar from '@/components/layout/Navbar.vue'
         <h1 class="text-6xl font-black leading-[0.9] tracking-tighter md:text-9xl">
           HOLA,
           <br />
-          SOY <span class="text-[#007F86]">GISELA.</span>
+          SOY 
+          <span class="text-lime-600">GISELA.</span>
         </h1>
 
         <p class="mt-8 max-w-2xl text-xl leading-relaxed md:text-3xl">
