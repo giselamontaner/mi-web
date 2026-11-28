@@ -35,7 +35,7 @@ import {
         </NavigationMenuItem>
 
         <NavigationMenuItem>
-          <NavigationMenuLink href="/contacto" class="font-bold">
+          <NavigationMenuLink href="/#/contacto" class="font-bold">
             Contacto
           </NavigationMenuLink>
         </NavigationMenuItem>
