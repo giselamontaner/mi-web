@@ -3,6 +3,7 @@
 
 @import "tailwindcss";
 @import "tw-animate-css";
+@import "./styles/variables.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -124,4 +125,36 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+
+/* ESTILOS GENERALES DE LA WEB */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-main);
+}
+
+#app {
+  min-height: 100vh;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+a {
+  cursor: pointer;
 }

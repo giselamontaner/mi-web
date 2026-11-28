@@ -1,0 +1,23 @@
+:root {
+  /* Colores principales */
+  --color-background: #eb8ed9;
+  --color-text: #10373d;
+
+  /* Colores protagonistas */
+  --color-pink: #ff4fa3;
+  --color-lime: #d7ff45;
+  --color-orange: #ff8a36;
+  --color-blue: #70d6ff;
+
+  /* Colores secundarios */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-gray: #777777;
+
+  /* Tipografía */
+  --font-main: Arial, Helvetica, sans-serif,
+
+  /* Tamaños */
+  --page-padding: 5%;
+  --border-radius: 20px;
+}
