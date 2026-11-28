@@ -1,9 +1,30 @@
 
+
 <script setup lang="ts">
+import FloatingDecor from '@/components/decorative/FloatingDecor.vue';
+
 </script>
 
 <template>
   <section class="relative flex min-h-[75vh] flex-col items-center justify-center px-[5%] text-center">
+
+
+    <floating-decor/>
+    <div
+  class="absolute right-[5%] top-[15%] z-10 rotate-12 rounded-full border-2 border-black bg-[#8cf74e] px-6 py-5 text-center shadow-[4px_4px_0px_#000] shadow-pink-600 md:right-[12%]"
+>
+  <span class="block text-xs font-black uppercase tracking-widest">
+    Art is
+  </span>
+
+  <span class="block text-2xl font-black text-red-600 leading-none">
+    NOT
+  </span>
+
+  <span class="block text-xs font-black uppercase tracking-widest">
+    perfect ♥
+  </span>
+</div>
 
     <p class="mb-6 text-sm font-bold uppercase tracking-[0.3em]">
       Artista · Valencia

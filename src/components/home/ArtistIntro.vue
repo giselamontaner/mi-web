@@ -13,7 +13,7 @@
 
         <h2 class="text-4xl font-black leading-tight md:text-6xl">
           NO SÉ HACER
-          <span class="text-[#007F86]">COSAS NORMALES.</span>
+          <span class="text-[#007F86]">COSAS PERFECTAS.</span>
         </h2>
       </div>
 

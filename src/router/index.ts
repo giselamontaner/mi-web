@@ -1,6 +1,6 @@
 import Home from "@/pages/home/Home.vue";
 import About from "@/pages/about/About.vue";
-import contact from "@/pages/contact/contact.vue";
+import Contact from "@/pages/contact/Contact.vue";
 import { createRouter, createWebHashHistory } from "vue-router";
 
 
@@ -21,7 +21,7 @@ export const router = createRouter({
     {
       path: '/contacto',
       name: 'contact',
-      component: contact
+      component: Contact
     },
     {
       path: '/:patchMatch(.*)',
