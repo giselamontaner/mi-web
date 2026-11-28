@@ -16,7 +16,9 @@
     </span>
 
     <!-- Pequeño círculo -->
-    <span class="absolute left-[15%] bottom-[15%] h-70 w-5 opacity-50 rounded-full bg-[#d7ff45]">
+    <span class="absolute left-[15%] bottom-[15%] h-26 w-5 opacity-50 rounded-full bg-[#d7ff45]">
+    </span>
+     <span class="absolute left-[15%] bottom-[36%] h-30 w-5 opacity-50 rounded-full bg-[#d7ff45]">
     </span>
 
     <!-- Estrella -->

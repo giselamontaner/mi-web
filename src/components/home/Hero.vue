@@ -30,7 +30,7 @@ import FloatingDecor from '@/components/decorative/FloatingDecor.vue';
       Artista · Valencia
     </p>
 
-    <h1 class="hero-title text-5xl font-black leading-[0.95] tracking-tighter text-[#007F86] md:text-7xl lg:text-9xl">
+    <h1 class="text-4xl font-black leading-[0.95] tracking-tighter text-[#007F86] sm:text-5xl md:text-7xl lg:text-9xl">
       PERSONAS,
       <br />
       RAREZAS &

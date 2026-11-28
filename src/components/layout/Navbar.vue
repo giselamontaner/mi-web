@@ -9,13 +9,13 @@ import {
 </script>
 
 <template>
-  <header class="w-full flex items-center justify-between px-[5%] py-6">
+  <header class="w-full flex items-center justify-between gap-4 px-[5%] py-5 sm:flex-row">
     <a href="/" class="text-2xl font-black tracking-tighter text-black">
       GISELA<span class="text-pink-500">®</span>
     </a>
 
     <NavigationMenu>
-      <NavigationMenuList class="gap-2">
+      <NavigationMenuList class="flex-wrap justify-center gap-2">
         <NavigationMenuItem>
           <NavigationMenuLink href="/" class="font-bold">
             Inicio
