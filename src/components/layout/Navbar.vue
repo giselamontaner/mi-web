@@ -23,7 +23,7 @@ import {
         </NavigationMenuItem>
 
         <NavigationMenuItem>
-          <NavigationMenuLink href="/obra" class="font-bold">
+          <NavigationMenuLink href="/#/obra" class="font-bold">
             Obra
           </NavigationMenuLink>
         </NavigationMenuItem>

@@ -45,7 +45,7 @@ import FloatingDecor from '@/components/decorative/FloatingDecor.vue';
     </p>
 
     <a
-      href="/obra"
+      href="/#/obra"
       class="mt-10 rounded-full border-2 border-black px-8 py-4 font-bold transition-all duration-300 hover:bg-black hover:text-white"
     >
       EXPLORAR MI OBRA ↗
