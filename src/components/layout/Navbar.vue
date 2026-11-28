@@ -29,7 +29,7 @@ import {
         </NavigationMenuItem>
 
         <NavigationMenuItem>
-          <NavigationMenuLink href="/sobre-mi" class="font-bold">
+          <NavigationMenuLink href="/#/sobre-mi" class="font-bold">
             Sobre mí
           </NavigationMenuLink>
         </NavigationMenuItem>
