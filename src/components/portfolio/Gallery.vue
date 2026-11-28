@@ -29,7 +29,7 @@ import { artworks } from '@/data/artworks'
       <article
         v-for="artwork in artworks"
         :key="artwork.id"
-        class="group overflow-hidden border-2 border-black"
+        class="group overflow-hidden border-2 border-black transition-all duration-300 hover:-translate-y-2 hover:shadow-[8px_8px_0px_#000] shadow-yellow-200"
       >
         <div class="flex min-h-[300px] items-center justify-center bg-white/20">
 
@@ -37,7 +37,7 @@ import { artworks } from '@/data/artworks'
             v-if="artwork.image"
             :src="artwork.image"
             :alt="artwork.title"
-            class="h-full w-full object-cover"
+            class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
           />
 
           <p v-else class="text-sm font-bold uppercase tracking-widest">
@@ -56,7 +56,7 @@ import { artworks } from '@/data/artworks'
             </p>
           </div>
 
-          <span class="text-xl">↗</span>
+          <span class="text-xl transition-transform duration300 grop-hover:translate-x-1 group-hover:-translate-y-1">↗</span>
         </div>
       </article>
 
