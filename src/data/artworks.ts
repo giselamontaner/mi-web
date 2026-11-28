@@ -26,14 +26,14 @@ export const artworks: Artwork[] = [
   {
     id: 2,
     title: 'laberinto DEL FAUNO',
-    category: 'dibujo',
+    category: 'Lapices de colores',
     year: 2022,
     image: laberinto,
   },
   {
     id: 3,
     title: 'mamá',
-    category: 'dibujo',
+    category: 'Dibujo',
     year: 2024,
     image: mama,
   },
@@ -61,7 +61,7 @@ export const artworks: Artwork[] = [
     {
     id: 7,
     title: 'Yayoi Kusama',
-    category: 'dibujo',
+    category: 'Dibujo',
     year: 2022,
     image: yayoi,
   },

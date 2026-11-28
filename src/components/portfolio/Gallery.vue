@@ -1,7 +1,25 @@
 
 <script setup lang="ts">
+import { ref, computed } from 'vue'
 import { artworks } from '@/data/artworks'
+
+const selectedCategory = ref('Todas')
+
+const categories = computed(() => {
+  return ['Todas', ...new Set(artworks.map(artwork => artwork.category))]
+})
+
+const filteredArtworks = computed(() => {
+  if (selectedCategory.value === 'Todas') {
+    return artworks
+  }
+
+  return artworks.filter(
+    artwork => artwork.category === selectedCategory.value
+  )
+})
 </script>
+
 
 <template>
   <section id="obra" class="px-[5%] py-24">
@@ -24,10 +42,26 @@ import { artworks } from '@/data/artworks'
       </div>
     </div>
 
+    <div class="mb-8 flex flex-wrap gap-3">
+        <button
+            v-for="category in categories"
+            :key="category"
+            @click="selectedCategory = category"
+            class="rounded-full border-2 border-black px-5 py-2 font-bold transition-all duration-300"
+            :class="
+            selectedCategory === category
+                ? 'bg-orange-400 text-yellow-200'
+                : 'bg-transparent hover:bg-[#18ddda] hover:text-black'
+            "
+        >
+            {{ category }}
+        </button>
+   </div>
+
     <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
 
       <article
-        v-for="artwork in artworks"
+        v-for="artwork in filteredArtworks"
         :key="artwork.id"
         class="group overflow-hidden border-2 border-black transition-all duration-300 hover:-translate-y-2 hover:shadow-[8px_8px_0px_#000] shadow-yellow-200"
       >
