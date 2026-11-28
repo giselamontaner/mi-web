@@ -1,0 +1,66 @@
+
+<script setup lang="ts">
+import { artworks } from '@/data/artworks'
+</script>
+
+<template>
+  <section id="obra" class="px-[5%] py-24">
+
+    <div class="mb-12 flex flex-col gap-4">
+      <p class="text-sm font-bold uppercase tracking-[0.3em]">
+        Selección de trabajos
+      </p>
+
+      <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <h2 class="text-5xl font-black leading-none tracking-tighter md:text-8xl">
+          ALGUNAS
+          <span class="text-[#007F86]">RAREZAS.</span>
+        </h2>
+
+        <p class="max-w-sm text-base md:text-lg">
+          Pinturas, retratos y otras formas de hacer un poco el ridículo
+          siendo humanos.
+        </p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+
+      <article
+        v-for="artwork in artworks"
+        :key="artwork.id"
+        class="group overflow-hidden border-2 border-black"
+      >
+        <div class="flex min-h-[300px] items-center justify-center bg-white/20">
+
+          <img
+            v-if="artwork.image"
+            :src="artwork.image"
+            :alt="artwork.title"
+            class="h-full w-full object-cover"
+          />
+
+          <p v-else class="text-sm font-bold uppercase tracking-widest">
+            Imagen próximamente
+          </p>
+
+        </div>
+
+        <div class="flex items-center justify-between border-t-2 border-black p-4">
+          <div>
+            <h3 class="font-bold uppercase">
+              {{ artwork.title }}
+            </h3>
+            <p class="text-sm">
+              {{ artwork.category }} · {{ artwork.year }}
+            </p>
+          </div>
+
+          <span class="text-xl">↗</span>
+        </div>
+      </article>
+
+    </div>
+
+  </section>
+</template>

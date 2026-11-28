@@ -3,6 +3,7 @@
 import Navbar from '@/components/layout/Navbar.vue'
 import Hero from '@/components/home/Hero.vue'
 import ArtistIntro from '@/components/home/ArtistIntro.vue';
+import Gallery from '@/components/portfolio/Gallery.vue';
 </script>
 
 <template>
@@ -10,5 +11,6 @@ import ArtistIntro from '@/components/home/ArtistIntro.vue';
     <Navbar />
     <Hero />
     <ArtistIntro/>
+    <Gallery/>
   </div>
 </template>
